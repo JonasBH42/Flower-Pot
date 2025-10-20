@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FlowerPot</string>
+    <string name ="pump_name">PUMP</string>
+    <string name ="light_name">LIGHT</string>
+    <string name="pump_auto">Auto</string>
+    <string name="pump_on">On</string>
+    <string name="pump_off">Off</string>
+    <string name="temps">Temperature: --.-</string>
+    <string name="wlok">Water Level: OK</string>
+    <string name="im_result">Get imaging data</string>
+    <string name="enter_pass">Enter Password</string>
+
+    <string name="pass_button">Submit</string>
+</resources>

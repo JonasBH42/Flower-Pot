@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <RadioGroup
+        android:id="@+id/pumpButtons"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="40dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/pumpName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/pump_name"
+            android:textSize="20sp" />
+
+        <RadioButton
+            android:id="@+id/pump_auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:onClick="pump"
+            android:text="@string/pump_auto" />
+
+
+        <RadioButton
+            android:id="@+id/pump_on"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:onClick="pump"
+            android:text="@string/pump_on" />
+
+        <RadioButton
+            android:id="@+id/pump_off"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:onClick="pump"
+            android:text="@string/pump_off" />
+    </RadioGroup>
+
+
+    <RadioGroup
+        android:id="@+id/lightButtons"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toLeftOf="@+id/pumpButtons"
+        android:layout_centerHorizontal="true"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/lightName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/light_name"
+            android:textSize="20sp" />
+
+
+        <RadioButton
+            android:id="@+id/light_auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:onClick="light"
+            android:text="@string/pump_auto" />
+
+
+        <RadioButton
+            android:id="@+id/light_on"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:onClick="light"
+            android:text="@string/pump_on" />
+
+        <RadioButton
+            android:id="@+id/light_off"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="false"
+            android:onClick="light"
+            android:text="@string/pump_off" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/temperature"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/temps"
+        android:textSize="24sp"
+        android:layout_below="@+id/pumpButtons"
+        android:layout_centerHorizontal="true"/>
+    <TextView
+        android:id="@+id/water_level"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/wlok"
+        android:textSize="24sp"
+        android:layout_below="@+id/temperature"
+        android:layout_centerHorizontal="true"/>
+
+    <Button
+        android:id="@+id/imaging"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/im_result"
+        android:layout_toRightOf="@+id/temperature"
+        android:textSize="10sp"
+        android:onClick="light"
+        android:layout_centerHorizontal="true"
+        android:layout_toEndOf="@+id/temperature" />
+
+    <TextView
+        android:id="@+id/image_data"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:layout_toRightOf="@id/temperature"
+        android:layout_below="@id/imaging"
+        android:layout_centerHorizontal="true"/>
+
+    <Button
+        android:id="@+id/take_pic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/water_level"
+        android:layout_centerHorizontal="true"
+        android:onClick="snapPic"
+        android:text="Take Picture" />
+
+    <ImageView
+        android:id="@+id/plant_image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/take_pic"
+        android:layout_centerHorizontal="true"
+
+         />
+
+
+
+</RelativeLayout>
